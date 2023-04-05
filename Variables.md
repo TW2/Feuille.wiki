@@ -18,23 +18,23 @@ Feuille's variables
 
 |Variable|Description|
 |--------|-----------|
-|%sE|Line's start time|
-|%eE|Line's end time|
-|%dE|Line's duration|
-|%mE|Line's middle time|
-|%sSr|Syllable's start time (relative)|
-|%eSr|Syllable's end time (relative)|
-|%dSr|Syllable's duration (relative)|
-|%mSr|Syllable's middle time (relative)|
-|%sSa|Syllable's start time (absolute)|
-|%eSa|Syllable's end time (absolute)|
-|%dSa|Syllable's duration (absolute)|
-|%mSa|Syllable's middle time (absolute)|
-|%sLr|Letter's start time (relative)|
-|%eLr|Letter's end time (relative)|
-|%dLr|Letter's duration (relative)|
-|%mLr|Letter's middle time (relative)|
-|%sLa|Letter's start time (absolute)|
-|%eLa|Letter's end time (absolute)|
-|%dLa|Letter's duration (absolute)|
-|%mLa|Letter's middle time (absolute)|
+|%sE|Sentence's start time|
+|%eE|Sentence's end time|
+|%dE|Sentence's duration|
+|%mE|Sentence's middle time|
+|%sSr|Syllable's start time (relative -> time of syllable without added time)|
+|%eSr|Syllable's end time (relative -> time of syllable without added time)|
+|%dSr|Syllable's duration (relative -> time of syllable without added time)|
+|%mSr|Syllable's middle time (relative -> time of syllable without added time)|
+|%sSa|Syllable's start time (absolute -> time of syllable from the beginning of the sentence)|
+|%eSa|Syllable's end time (absolute -> time of syllable from the beginning of the sentence)|
+|%dSa|Syllable's duration (absolute -> time of syllable from the beginning of the sentence)|
+|%mSa|Syllable's middle time (absolute -> time of syllable from the beginning of the sentence)|
+|%sLr|Letter's start time (relative -> time of letter without added time)|
+|%eLr|Letter's end time (relative -> time of letter without added time)|
+|%dLr|Letter's duration (relative -> time of letter without added time)|
+|%mLr|Letter's middle time (relative -> time of letter without added time)|
+|%sLa|Letter's start time (absolute -> time of letter from the beginning of the sentence)|
+|%eLa|Letter's end time (absolute -> time of letter from the beginning of the sentence)|
+|%dLa|Letter's duration (absolute -> time of letter from the beginning of the sentence)|
+|%mLa|Letter's middle time (absolute -> time of letter from the beginning of the sentence)|
