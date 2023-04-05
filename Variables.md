@@ -95,3 +95,12 @@ Feuille's variables
 |%pLmt|Sentence’s margin top|
 |%pLmb|Sentence’s margin bottom|
 |%pLi|Sentence’s line index|
+|%pSsi|Syllable’s index|
+|%pLsi|Syllable’s index|
+|%pLii|Letter’s inner index|
+|%pLoi|Letter’s outer index|
+|%pEst|Sentence without tags|
+|%pSst|Syllable without tags|
+|%pLst|Letter without tags|
+|%pStg|Syllable’s tags|
+|%pLtg|Letter’s tags|
