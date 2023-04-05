@@ -68,3 +68,30 @@ Feuille's variables
 |%sLt|Letter’s top position|
 |%sLm|Letter’s middle position|
 |%sLb|Letter’s bottom position|
+|%pEl|Sentence’s layer|
+|%pEs|Sentence’s style name|
+|%pEa|Sentence’s actor or name|
+|%pEml|Sentence’s margin left|
+|%pEmr|Sentence’s margin right|
+|%pEmv|Sentence’s margin vertical|
+|%pEmt|Sentence’s margin top|
+|%pEmb|Sentence’s margin bottom|
+|%pEi|Sentence’s line index|
+|%pSl|Sentence’s layer|
+|%pSs|Sentence’s style name|
+|%pSa|Sentence’s actor or name|
+|%pSml|Sentence’s margin left|
+|%pSmr|Sentence’s margin right|
+|%pSmv|Sentence’s margin vertical|
+|%pSmt|Sentence’s margin top|
+|%pSmb|Sentence’s margin bottom|
+|%pSi|Sentence’s line index|
+|%pLl|Sentence’s layer|
+|%pLs|Sentence’s style name|
+|%pLa|Sentence’s actor or name|
+|%pLml|Sentence’s margin left|
+|%pLmr|Sentence’s margin right|
+|%pLmv|Sentence’s margin vertical|
+|%pLmt|Sentence’s margin top|
+|%pLmb|Sentence’s margin bottom|
+|%pLi|Sentence’s line index|
