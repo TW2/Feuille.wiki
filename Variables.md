@@ -18,23 +18,53 @@ Feuille's variables
 
 |Variable|Description|
 |--------|-----------|
-|%sE|Sentence's start time|
-|%eE|Sentence's end time|
-|%dE|Sentence's duration|
-|%mE|Sentence's middle time|
-|%sSr|Syllable's start time (relative -> time of syllable without added time)|
-|%eSr|Syllable's end time (relative -> time of syllable without added time)|
-|%dSr|Syllable's duration (relative -> time of syllable without added time)|
-|%mSr|Syllable's middle time (relative -> time of syllable without added time)|
-|%sSa|Syllable's start time (absolute -> time of syllable from the beginning of the sentence)|
-|%eSa|Syllable's end time (absolute -> time of syllable from the beginning of the sentence)|
-|%dSa|Syllable's duration (absolute -> time of syllable from the beginning of the sentence)|
-|%mSa|Syllable's middle time (absolute -> time of syllable from the beginning of the sentence)|
-|%sLr|Letter's start time (relative -> time of letter without added time)|
-|%eLr|Letter's end time (relative -> time of letter without added time)|
-|%dLr|Letter's duration (relative -> time of letter without added time)|
-|%mLr|Letter's middle time (relative -> time of letter without added time)|
-|%sLa|Letter's start time (absolute -> time of letter from the beginning of the sentence)|
-|%eLa|Letter's end time (absolute -> time of letter from the beginning of the sentence)|
-|%dLa|Letter's duration (absolute -> time of letter from the beginning of the sentence)|
-|%mLa|Letter's middle time (absolute -> time of letter from the beginning of the sentence)|
+|%Es|Sentence's start time|
+|%Ee|Sentence's end time|
+|%Ed|Sentence's duration|
+|%Em|Sentence's middle time|
+|%Sdr|Syllable's start time (relative -> time of syllable without added time)|
+|%Ser|Syllable's end time (relative -> time of syllable without added time)|
+|%Sdr|Syllable's duration (relative -> time of syllable without added time)|
+|%Smr|Syllable's middle time (relative -> time of syllable without added time)|
+|%Ssa|Syllable's start time (absolute -> time of syllable from the beginning of the sentence)|
+|%Sea|Syllable's end time (absolute -> time of syllable from the beginning of the sentence)|
+|%Sda|Syllable's duration (absolute -> time of syllable from the beginning of the sentence)|
+|%Sma|Syllable's middle time (absolute -> time of syllable from the beginning of the sentence)|
+|%Lsr|Letter's start time (relative -> time of letter without added time)|
+|%Ler|Letter's end time (relative -> time of letter without added time)|
+|%Ldr|Letter's duration (relative -> time of letter without added time)|
+|%Lmr|Letter's middle time (relative -> time of letter without added time)|
+|%Lsa|Letter's start time (absolute -> time of letter from the beginning of the sentence)|
+|%Lea|Letter's end time (absolute -> time of letter from the beginning of the sentence)|
+|%Lda|Letter's duration (absolute -> time of letter from the beginning of the sentence)|
+|%Lma|Letter's middle time (absolute -> time of letter from the beginning of the sentence)|
+|%sEw|Sentence’s width|
+|%sEh|Sentence’s height|
+|%sEx|Sentence’s X position|
+|%sEy|Sentence’s Y position|
+|%sEl|Sentence’s left position|
+|%sEc|Sentence’s center position|
+|%sEr|Sentence’s right position|
+|%sEt|Sentence’s top position|
+|%sEm|Sentence’s middle position|
+|%sEb|Sentence’s bottom position|
+|%sSw|Syllable’s width|
+|%sSh|Syllable’s height|
+|%sSx|Syllable’s X position|
+|%sSy|Syllable’s Y position|
+|%sSl|Syllable’s left position|
+|%sSc|Syllable’s center position|
+|%sSr|Syllable’s right position|
+|%sSt|Syllable’s top position|
+|%sSm|Syllable’s middle position|
+|%sSb|Syllable’s bottom position|
+|%sLw|Letter’s width|
+|%sLh|Letter’s height|
+|%sLx|Letter’s X position|
+|%sLy|Letter’s Y position|
+|%sLl|Letter’s left position|
+|%sLc|Letter’s center position|
+|%sLr|Letter’s right position|
+|%sLt|Letter’s top position|
+|%sLm|Letter’s middle position|
+|%sLb|Letter’s bottom position|
