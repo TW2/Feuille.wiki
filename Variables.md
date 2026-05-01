@@ -13,8 +13,3 @@ Feuille's variables
 |%posAF[x1,y1,x2,y2]|Random position for x and y|
 |%num[a1,a2]|Random number|
 |$wordinlowercase|Return the result of a function which is on variable area|
-
-- version 3.x/new:
-
-|Variable|Description|
-|--------|-----------|
